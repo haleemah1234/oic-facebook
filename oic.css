@@ -1,0 +1,124 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+#input-box{
+    width: 420px;
+    height: 440px;
+    border-radius: 7px;
+    background-color: antiquewhite;
+    margin-top: 150px;
+}
+.button{
+    width: 96%;
+    height: 50px;
+    margin: 10px;
+    border-radius: 6px;
+    border: none;
+    background-color: blue;
+    
+}
+.input{
+    width: 95%;
+    height: 50px;
+    margin-left: 10px;
+    border-radius: 6px;
+    border: none;
+}
+.inputing{
+    margin-top: 20px;
+     width: 95%;
+     height: 50px;
+     margin-left: 10px;
+      border-radius: 6px;
+       border: none;
+       margin-bottom: 30px;
+
+}
+.facebook h1{
+    color: blue;
+    display: flex;
+    justify-content: center;
+    padding-top: 300px;
+    font-size:60px;
+    padding-right: 120px;
+    font-family: 'Times New Roman', Times, serif;
+}
+#login{
+    display: flex;
+    align-items: center;
+    justify-content:space-evenly;
+}
+
+.tag{
+    color: white;
+    font-size: 20px;
+    text-decoration: none;
+
+}
+.password{
+    display: flex;
+    justify-content: center;
+    text-decoration: none;
+    color: blue;
+    font-size: 19px;
+}
+.facebook h3{
+    font-size: 30px;
+    padding-left: 90px;
+}
+.btn{
+    background-color: rgb(31, 228, 13);
+    border-radius: 6px;
+    width: 70%;
+    height: 60px;
+    border: none;
+    margin-left: 50px;
+    margin-top: 65px;
+    
+}
+
+.create-footer{
+    font-size: 20px;
+    text-align: center;
+    /* margin: 11px; */
+    /* margin-left: 33px; */
+    padding: 12px 0;
+
+}
+@media screen and (max-width:768px){
+   #login{
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    justify-content:space-evenly;
+}
+#input-box{
+    width: 100%;
+    height: 440px;
+    border-radius: 7px;
+    background-color: antiquewhite;
+    margin-top: 11px;
+    margin-left: 15px;
+}
+.facebook{
+    width: 100%;
+    margin: 0 auto;
+}
+
+.facebook h1{
+    text-align: center;
+    padding-right: 0;
+    padding-top: 3px;
+}
+        
+.facebook h3{
+    text-align: center;
+    font-size: 19px;
+     padding-left: 0;
+}
+        
+}
+    
+
